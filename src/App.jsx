@@ -8,7 +8,8 @@ import Otziv from './components/Otziv'
 import Nemnogo from './components/Nemnogo'
 import Stat from './components/Stat'
 import Footer from './components/Footer'
-import Products from './components/products'
+import Tovar from './components/Tovar'
+
 
 
 
@@ -18,7 +19,7 @@ const App = () => {
       <Header/>
       <Showcase/>
       <Categories/>
-      <Products/>
+      <Tovar/>
       <Second/>
       <Otziv/>
       <Nemnogo/>

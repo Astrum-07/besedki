@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { PRODUCT } from '../api';
 
-const Products = () => {
+const Tovar = () => {
   const categories = ['Беседки', 'Бани', 'Площадки', 'Дома', 'Перголы', 'Бренды'];
   const [activeTab, setActiveTab] = useState('Беседки');
 
@@ -104,4 +104,4 @@ const Products = () => {
   );
 };
 
-export default Products;
+export default Tovar;
